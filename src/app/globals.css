@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-navy:         #0a2440;
+  --color-deep-navy:    #06182b;
+  --color-hero-navy:    #16436f;
+  --color-cyan:         #19a3d6;
+  --color-blue-accent:  #1c6fb3;
+  --color-red:          #c4362e;
+  --color-ink:          #16242f;
+  --color-body:         #46586a;
+  --color-body-muted:   #5a6b78;
+  --color-dark-text:    #b9c7d6;
+  --color-dark-muted:   #9fb1c2;
+  --color-nav-text:     #cdd9e4;
+  --color-section-bg:   #f3f6f9;
+  --color-card-border:  #e2e8ee;
+  --color-chart-us:     #9aa9b6;
+  --color-chart-ca:     #7d8d9b;
+  --color-cta-text:     #04223c;
+  --color-deep-text:    #22323f;
+  --color-chart-note:   #90a2b3;
+
+  /* Font families */
+  --font-heading: var(--font-archivo), 'Archivo', sans-serif;
+  --font-sans:    var(--font-source-sans), 'Source Sans 3', sans-serif;
+
+  /* Border radius */
+  --radius-btn:  6px;
+  --radius-card: 10px;
+  --radius-img:  12px;
+  --radius-hero: 14px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(0,0,0,.04);
+  --shadow-img:  0 16px 38px rgba(10,36,64,.18);
+  --shadow-hero: 0 20px 50px rgba(3,12,22,.45);
+  --shadow-pill: 0 8px 24px rgba(10,36,64,.22);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-source-sans), 'Source Sans 3', sans-serif;
+  color: #46586a;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-archivo), 'Archivo', sans-serif;
+  margin: 0;
+}
